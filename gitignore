@@ -1,0 +1,30 @@
+# .NET build outputs
+bin/
+obj/
+
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# Runtime data
+publish/
+
+# Logs
+logs/
+*.log
+
+# NuGet
+.nuget/
+packages/
+
+# Exceptions to the rule
+!packages/repositories.config
